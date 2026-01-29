@@ -1,0 +1,108 @@
+{
+  "students": [
+    {
+      "id": "2222",
+      "name": "Fahana",
+      "email": "fahanamida@gmail.com",
+      "number": "7591956218",
+      "course": "Mearn Stack Developer",
+      "batch": "Sep 2025"
+    },
+    {
+      "id": "0902",
+      "name": "Ansil Shihab",
+      "email": "ansil@gamil.com",
+      "number": "7909143157",
+      "course": "Python",
+      "batch": "June 2025"
+    },
+    {
+      "id": "0640",
+      "name": "Nabeel",
+      "email": "nabeel@gamil.com",
+      "number": "8138090931",
+      "course": "Flutter",
+      "batch": "June 25"
+    },
+    {
+      "id": "e17b",
+      "name": "Azhal Zain",
+      "email": "azhal@gamil.com",
+      "number": "9633565537",
+      "course": "Python",
+      "batch": "Sep 25"
+    },
+    {
+      "id": "f24e",
+      "name": "Ameya Sajjevan",
+      "email": "ameya@gamil.com",
+      "number": "9874563210",
+      "course": "Mearn ",
+      "batch": "Sep 25"
+    },
+    {
+      "id": "4d6b",
+      "name": "Faiyz",
+      "email": "fayiz@gmail.com",
+      "number": "9744434497",
+      "course": "Digital Marketing",
+      "batch": "June "
+    },
+    {
+      "id": "f868",
+      "name": "Kaathu",
+      "email": "Kaathu@gmail.com",
+      "number": "8854625841",
+      "course": "SEO",
+      "batch": "D2 jan"
+    },
+    {
+      "id": "f93a",
+      "name": "Aswin",
+      "email": "aswin@gmail.com",
+      "number": "7539514045",
+      "course": "Mearn",
+      "batch": "Sep 25"
+    },
+    {
+      "id": "dfe5",
+      "name": "nhjhh",
+      "email": "jjjhj",
+      "number": "ijioio",
+      "course": "njh",
+      "batch": "klkbhghgygyh"
+    },
+    {
+      "id": "eebd",
+      "name": "cbhdchv",
+      "email": "cdhchd",
+      "number": "ncbhdh",
+      "course": "dvhdh",
+      "batch": "schdgc"
+    },
+    {
+      "id": "755b",
+      "name": "dsdsddf",
+      "email": "dsdf",
+      "number": "sdff",
+      "course": "ddfdsf",
+      "batch": "dsds"
+    },
+    {
+      "id": "c030",
+      "name": "fjng",
+      "email": "nbjgb",
+      "number": "nfjejf",
+      "course": "fjej",
+      "batch": "jgjr"
+    },
+    {
+      "id": "6f63",
+      "name": "dhbdhv",
+      "email": " f fjvf",
+      "number": "njfnvj",
+      "course": " jvjfvnj",
+      "batch": " jfvj"
+    }
+  ]
+}
